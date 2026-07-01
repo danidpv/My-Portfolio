@@ -8,33 +8,40 @@ function AboutCard() {
       <Card.Body>
         <blockquote className="blockquote mb-0">
           <p style={{ textAlign: "justify" }}>
-            Hi Everyone, I am <span className="purple">Daniel Del Pino </span>
-            from <span className="purple"> Sevilla, España.</span>
+            Soy <span className="purple">Daniel Del Pino Velazquez</span>,
+            desarrollador web de{" "}
+            <span className="purple">Sevilla / Dos Hermanas.</span>
             <br />
-            I am currently employed as a Junior developer.
+            Trabajo construyendo aplicaciones y herramientas internas para
+            entornos donde el software tiene que ser fiable, claro y facil de
+            mantener.
             <br />
-            I have completed a Higher Vocational Diploma in Web Application
-            Development.
+            Me forme en Desarrollo de Aplicaciones Web y actualmente enfoco mi
+            carrera en unir producto, datos y operativa: entender el proceso,
+            detectar cuellos de botella y convertirlos en herramientas utiles.
             <br />
             <br />
-            Apart from coding, some other activities that I love to do!
+            Lo que mas me define como desarrollador:
           </p>
           <ul>
             <li className="about-activity">
-              <ImPointRight /> Playing Games
+              <ImPointRight /> Desarrollo de aplicaciones internas con impacto
+              real en negocio.
             </li>
             <li className="about-activity">
-              <ImPointRight /> Writing Tech Blogs
+              <ImPointRight /> Automatizacion de procesos, validaciones y
+              reporting.
             </li>
             <li className="about-activity">
-              <ImPointRight /> Travelling
+              <ImPointRight /> Interfaces web claras, mantenibles y pensadas
+              para usuarios reales.
             </li>
           </ul>
 
           <p style={{ color: "rgb(155 126 172)" }}>
-            "Strive to build things that make a difference!"{" "}
+            "Construir software util, claro y preparado para evolucionar."{" "}
           </p>
-          <footer className="blockquote-footer">Daniidpv</footer>
+          <footer className="blockquote-footer">Daniel Del Pino</footer>
         </blockquote>
       </Card.Body>
     </Card>

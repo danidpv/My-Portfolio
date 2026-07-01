@@ -13,10 +13,10 @@ function Projects() {
       <Particle />
       <Container>
         <h1 className="project-heading">
-          My Recent <strong className="purple">Works </strong>
+          Proyectos <strong className="purple">Destacados </strong>
         </h1>
         <p style={{ color: "white" }}>
-          Here are a few projects I've worked on recently.
+          Algunos proyectos personales y practicos que he desarrollado.
         </p>
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
           <Col md={4} className="project-card">
@@ -24,19 +24,9 @@ function Projects() {
               imgPath={buscadorBebidas}
               isBlog={false}
               title="Buscador de Bebidas"
-              description="A drink recipe search app that allows users to save and prepare their favorite beverages.."
+              description="Aplicacion de busqueda de recetas de bebidas con React y TypeScript, pensada para guardar y consultar preparaciones favoritas."
               ghLink="https://github.com/danidpv/Buscador-bebidas-react-typescript"
               demoLink="https://buscador-bebidas-react-typescript.vercel.app/"
-            />
-          </Col>
-
-          <Col md={4} className="project-card">
-            <ProjectCard
-              imgPath={Clickup}
-              isBlog={false}
-              title="ClickUp"
-              description="My personal Project of TFG, An application designed to help users showcase themselves by sharing their social media links and a brief description of their work. "
-              ghLink="https://github.com/danidpv/Clickup"
             />
           </Col>
 
@@ -45,8 +35,18 @@ function Projects() {
               imgPath={guitarLA}
               isBlog={false}
               title="GuitarLa"
-              description="An interactive guitar e-commerce website built with React and TypeScript, designed as a practical project for improving development skills."
+              description="E-commerce interactivo de guitarras desarrollado con React y TypeScript, creado como proyecto practico para reforzar arquitectura frontend."
               ghLink="https://github.com/danidpv/Proyecto-Guitarras"
+            />
+          </Col>
+
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={Clickup}
+              isBlog={false}
+              title="ClickUp"
+              description="Proyecto personal de TFG para centralizar enlaces sociales y una presentacion breve del perfil profesional de cada usuario."
+              ghLink="https://github.com/danidpv/Clickup"
             />
           </Col>
         </Row>

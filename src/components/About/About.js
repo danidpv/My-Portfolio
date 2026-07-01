@@ -6,6 +6,7 @@ import Techstack from "./Techstack";
 import Aboutcard from "./AboutCard";
 import laptopImg from "../../Assets/about.png";
 import Toolstack from "./Toolstack";
+import Experience from "./Experience";
 
 function About() {
   return (
@@ -35,13 +36,19 @@ function About() {
           </Col>
         </Row>
         <h1 className="project-heading">
-          Professional <strong className="purple">Skillset </strong>
+          Experiencia <strong className="purple">Tecnica </strong>
+        </h1>
+
+        <Experience />
+
+        <h1 className="project-heading">
+          Stack <strong className="purple">Tecnologico </strong>
         </h1>
 
         <Techstack />
 
         <h1 className="project-heading">
-          <strong className="purple">Tools</strong> I use
+          <strong className="purple">Herramientas</strong> de trabajo
         </h1>
         <Toolstack />
 

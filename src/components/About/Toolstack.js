@@ -1,27 +1,28 @@
 import React from "react";
 import { Col, Row } from "react-bootstrap";
 import {
-  SiVisualstudiocode,
   SiPostman,
   SiSlack,
+  SiVisualstudiocode,
   SiVercel,
 } from "react-icons/si";
+
+const tools = [
+  { name: "VS Code", icon: <SiVisualstudiocode /> },
+  { name: "Postman", icon: <SiPostman /> },
+  { name: "Slack", icon: <SiSlack /> },
+  { name: "Vercel", icon: <SiVercel /> },
+];
 
 function Toolstack() {
   return (
     <Row style={{ justifyContent: "center", paddingBottom: "50px" }}>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiVisualstudiocode />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiPostman />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiSlack />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiVercel />
-      </Col>
+      {tools.map((tool) => (
+        <Col xs={6} sm={4} md={2} className="tech-icons" key={tool.name}>
+          {tool.icon}
+          <span className="tech-icon-label">{tool.name}</span>
+        </Col>
+      ))}
     </Row>
   );
 }
